@@ -98,7 +98,7 @@ Excel is the right tool at this data size. The extensions below add things a spr
 - Automated import from broker statements, instead of manual entry
 - Independent validation of the Excel metrics in Python
 - Statistical testing of expectancy (confidence intervals, simulation) to show how noisy small samples are
-- A Power BI view for sharing results with people who do not use Excel
+- A Power BI report for browser-based, interactive viewing and filtering without opening the workbook
 
 ## Disclaimer
 
