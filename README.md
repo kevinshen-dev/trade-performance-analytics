@@ -22,6 +22,20 @@ I built it from my own discretionary trading record to answer one question with 
 - **Position-size calculator:** shares to buy from entry, stop, max risk and max position size.
 - **Built-in data checks:** a `Checks` sheet flags duplicate IDs, exits dated before entry, exits larger than the position, missing capital rows, and realized capital that does not reconcile to the trade log.
 
+## Screenshots
+
+**Portfolio statistics:** risk metrics, Sharpe ratio and profit factor, each with a plain-language note beside it.
+
+![Portfolio Stats](images/portfolio-stats.png)
+
+**Expectancy by risk bucket:** a conviction-sizing check, not a "risk more, make more" claim.
+
+![Risk Buckets](images/risk-buckets.png)
+
+**Trade Analyzer:** pick any trade ID to see its full timeline, partial exits, and P/L and R per leg.
+
+![Trade Analyzer](images/trade-analyzer.png)
+
 ## Workbook structure
 
 | Sheet | Purpose |
